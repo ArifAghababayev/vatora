@@ -1,0 +1,2 @@
+/* Vatora mark: a V with a lightning stroke. `light` = yellow tile for dark backgrounds. */
+export const LOGO = (light) => `<svg viewBox="0 0 48 48" class="logo"><rect x="2" y="2" width="44" height="44" rx="13" fill="${light ? "#F2B705" : "#0B3B4F"}"/><path d="M11 13 L24 36 L37 13" fill="none" stroke="${light ? "#0B3B4F" : "#FFFFFF"}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M25.5 10 L20.5 21 H27 L22 31" fill="none" stroke="${light ? "#FFFFFF" : "#F2B705"}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
